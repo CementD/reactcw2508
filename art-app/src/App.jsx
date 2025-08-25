@@ -1,4 +1,3 @@
-// App.js
 import { BrowserRouter, Routes, Route, Link, useLocation, useNavigate } from "react-router-dom";
 import Artist from './components/Artist';
 import WorldWonders from './components/WorldWonders';
